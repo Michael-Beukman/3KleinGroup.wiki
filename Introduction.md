@@ -6,4 +6,5 @@ We are using the following services:
 - [Taiga](https://taiga.io/)
 
 Circle CI test badge is up.
-Coveralls code coverage is not up
+
+Coveralls code badge is up.
