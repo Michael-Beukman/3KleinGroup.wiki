@@ -37,7 +37,7 @@ about at the current stage as well as what our current user stories and future o
 [2020/02/28, 04:48:49] Michael Beukman: Thank you. 
 I put up some of the user stories that I could see. I'm not sure if it is good. Please let me know, and I'll modify them if it's bad.
 
-[2020/02/28, 04:49:36] Michael Beukman: @27795366198 I think it's best if you overwrite the master branch with your guy branch. It looks like that's a known bug in coveralls.
+[2020/02/28, 04:49:36] Michael Beukman: @Guy I think it's best if you overwrite the master branch with your guy branch. It looks like that's a known bug in coveralls.
 
 [2020/02/28, 06:55:47] Matthew: Thank you Mr Guy. As for the daily scrums over the weekend, I dont think we have to do scrums every day but it has to be ~every 2 days from what I remember. As long as we break up who is going to do what user story it should be fine.
 
@@ -87,9 +87,8 @@ would transfer it and then how would we allow for you to get back to the origina
 
 [2020/02/28, 10:22:18] Michael Beukman: Stuff seems to be less broken when you move all of the cobertura stuff from build.gradle to app/build.gradle. It now says 0% coverage instead of N/A
 
-[2020/02/28, 12:35:59] Michael Beukman: @27795366198
 
-[2020/02/28, 12:36:49] Michael Beukman: @27795366198 Do you know if the android  activity instrumented test ever ran?
+[2020/02/28, 12:36:49] Michael Beukman: @Guy Do you know if the android  activity instrumented test ever ran?
 
 [2020/02/28, 12:46:29] Guy Axelrod: I don't think so. Don't you need to use a different testing framework for that (I.e. not JUnit)?
 
@@ -111,7 +110,7 @@ pravesh that the minutes, the meeting, user stories and delegation of them as we
 
 [2020/02/28, 18:56:05] Matthew: I thought you were already added as wearedevo
 
-[2020/02/28, 19:00:03] Matthew: @27792691987 could you please add guy, I cant find a way to add a new person
+[2020/02/28, 19:00:03] Matthew:@Michael could you please add guy, I cant find a way to add a new person
 
 [2020/02/28, 19:08:40] Guy Axelrod: Oh no, you're right. I didn't realize it's integrated with Github
 
