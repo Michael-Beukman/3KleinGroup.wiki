@@ -8,3 +8,5 @@ We are using the following services:
 Circle CI test badge is up.
 
 Coveralls code badge is up.
+
+[Taiga Wiki Link](https://tree.taiga.io/project/michael-beukman-3kleingroup/wiki/home)
